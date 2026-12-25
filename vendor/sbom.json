@@ -1,0 +1,112 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-25T23:43:50.523Z",
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "tools": [
+      {
+        "vendor": "npm",
+        "name": "cli",
+        "version": "11.6.2"
+      }
+    ],
+    "component": {
+      "bom-ref": "gingerbread-fighting@1.0.0",
+      "type": "application",
+      "name": "gingerbread-fighting",
+      "version": "1.0.0",
+      "scope": "required",
+      "description": "One-screen present hunt",
+      "purl": "pkg:npm/gingerbread-fighting@1.0.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:private",
+          "value": "true"
+        }
+      ],
+      "externalReferences": []
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "@fontsource/fredoka@5.2.5",
+      "type": "library",
+      "name": "@fontsource/fredoka",
+      "version": "5.2.5",
+      "scope": "required",
+      "purl": "pkg:npm/%40fontsource/fredoka@5.2.5",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@fontsource/fredoka/-/fredoka-5.2.5.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d8a13123ad9e3087b416b214be8231415bef4e13ee6a142ef8787618f28a5f03d4d4bfb3aae4b7281294c334e1cb0962600c5861e9899fd86bf58a5d986eb52d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "OFL-1.1"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "three@0.160.1",
+      "type": "library",
+      "name": "three",
+      "version": "0.160.1",
+      "scope": "required",
+      "purl": "pkg:npm/three@0.160.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/three/-/three-0.160.1.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "060976c0f272a43399d6cb40c707d601c2745907fb433969b6cc648d889444fcfe9f99384410cbb2afba7fd63be536319fa6872dc5b3f89366c133975ab41305"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "gingerbread-fighting@1.0.0",
+      "dependsOn": [
+        "@fontsource/fredoka@5.2.5",
+        "three@0.160.1"
+      ]
+    },
+    {
+      "ref": "@fontsource/fredoka@5.2.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "three@0.160.1",
+      "dependsOn": []
+    }
+  ]
+}

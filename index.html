@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#112654" />
+    <title>Gingerbread Fighting</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas aria-hidden="true"></canvas>
+    <main>
+      <section>
+        <h1>Gingerbread<br />Fighting</h1>
+        <p id="loading">Baking the cookies…</p>
+      </section>
+    </main>
+    <noscript>Turn on JavaScript to play.</noscript>
+    <script type="module">
+      import("./src/ui.mjs").catch((error) => {
+        console.error(error);
+        document.querySelector("main").innerHTML =
+          '<section class="card">The snow globe couldn’t start. Check your connection and enable WebGL in your browser.<button onclick="location.reload()">Try again</button></section>';
+      });
+    </script>
+  </body>
+</html>

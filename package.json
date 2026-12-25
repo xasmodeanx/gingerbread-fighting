@@ -1,0 +1,14 @@
+{
+  "name": "gingerbread-fighting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-screen present hunt",
+  "scripts": {
+    "test": "node tests/rules.mjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "5.2.5",
+    "three": "0.160.1"
+  }
+}
